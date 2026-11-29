@@ -72,8 +72,8 @@ The backend design has undergone an iterative review process
 incorporating faculty advisor feedback and findings from
 student interviews.
 
-- [Backend Design V1 - Advisor Feedback](Backend_Design/Backend_Design_V1_Advisor_Comments.pdf)
-- [Backend Design V2 - Proposed Revision](Backend_Design/Backend_Design_V2.pdf)
+- [Backend Design V1 - Advisor Feedback](Backend_Design/ReFrame%20Backend%20Design%20with%20Advisor%20Comments.pdf)
+- [Backend Design V2 - Proposed Revision](Backend_Design/ReFrame%20Backend%20Design%20V2.pdf)
 
 #### Design Revision Status
 
@@ -100,7 +100,7 @@ university IT confirmation.
 
 The user stories document stakeholder needs, expected system interactions, and functional expectations for ReFrame.
 
-- [User Stories](User_Stories.md)
+- [User Stories](Documentation/User_Stories.md)
 
 ### Design Diagrams
 
@@ -134,9 +134,9 @@ The system is designed to integrate with university sign-in and student-record s
 
 | Document | Description |
 |---|---|
-| [Requirements Document](Requirements_Document.md) | Functional and non-functional requirements, including requirement IDs. |
-| [Technical Specification](Technical_Specification.md) | System architecture, component interfaces, and technical design decisions. |
-| [Test Plan](Test_Plan.md) | Verification and validation strategy, test cases, acceptance criteria, and testing responsibilities. |
+| [Requirements Document](Documentation/Requirements_Document.md) | Functional and non-functional requirements, including requirement IDs. |
+| [Technical Specification](Documentation/Technical_Specification.md) | System architecture, component interfaces, and technical design decisions. |
+| [Test Plan](Documentation/Test_Plan.md) | Verification and validation strategy, test cases, acceptance criteria, and testing responsibilities. |
 
 ### Verification and Validation
 
@@ -167,7 +167,7 @@ Test execution and evaluation results will be documented during the implementati
 
 The project task list documents development activities, assigned responsibilities, milestones, and the project timeline.
 
-- [Project Tasks and Timeline](Tasklist.md)
+- [Project Tasks and Timeline](Documentation/Tasklist.md)
 
 ---
 
@@ -177,7 +177,7 @@ The project task list documents development activities, assigned responsibilitie
 
 ### Supporting Documentation
 
-- [Ethics Statement](Ethics_Statement.md)
+- [Ethics Statement](Documentation/Ethics_Statement.md)
 
 ---
 
