@@ -58,8 +58,8 @@ The proposed system allows students to document accomplishments, challenges, and
 
 ### Supporting Documentation
 
-- [Backend Design V1 - Advisor Feedback](Backend_Design/ReFrame%20Backend%20Design%20with%20Advisor%20Comments.pdf)
-- [Backend Design V2 - Proposed Revision](Backend_Design/ReFrame%20Backend%20Design%20V2.pdf)
+- [Project Description](Documentation/Project-Description.md)
+- [Project Constraints](Documentation/Project-Constraints.md)
 
 ---
 
