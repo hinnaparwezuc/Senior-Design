@@ -65,6 +65,37 @@ The proposed system allows students to document accomplishments, challenges, and
 
 ## 3. User Stories and Design Diagrams
 
+
+### Backend Design and Advisor Review
+
+The backend design has undergone an iterative review process
+incorporating faculty advisor feedback and findings from
+student interviews.
+
+- [Backend Design V1 - Advisor Feedback](Backend_Design/Backend_Design_V1_Advisor_Comments.pdf)
+- [Backend Design V2 - Proposed Revision](Backend_Design/Backend_Design_V2.pdf)
+
+#### Design Revision Status
+
+Version 2 incorporates revisions addressing faculty advisor
+feedback, including:
+
+- A literature-informed reflective move framework.
+- Adaptive AI-assisted follow-up questions without grading
+  or student performance ratings.
+- Further decomposition of the reflection service.
+- Reduced dependency on external university records.
+- Revised interfaces between backend components.
+- Student access to previous reflection responses.
+- Low-engagement and bypass detection mechanisms.
+- IDP-aligned goal setting.
+- Human assistance and non-AI fallback options.
+
+Version 2 is pending faculty advisor review and team
+reconciliation. External integrations remain subject to
+university IT confirmation.
+
+
 ### User Stories
 
 The user stories document stakeholder needs, expected system interactions, and functional expectations for ReFrame.
