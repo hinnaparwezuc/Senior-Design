@@ -222,11 +222,13 @@ The following professional biographies document the academic backgrounds, techni
 
 ### Project Expenses
 
-<!-- To be completed after confirming project expenses. -->
+No project-related expenses have been incurred to date.
+
+**Total Expenses: $0.00**
 
 ### Donated Equipment and Resources
 
-<!-- To be completed after confirming donated resources, their value, and their source. -->
+No donated equipment or materials have been received.
 
 ---
 
