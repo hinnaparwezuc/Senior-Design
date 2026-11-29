@@ -40,8 +40,8 @@ All dates listed below are in 2026. Attendance counts refer to student team memb
 | Oct 28 | 4:00-5:00 PM | 1.0 hr | Team, 5/5, and advisors | Online | Reviewed the project task list, milestones, timeline, and effort matrix. Assignment 8. |
 | Oct 30 | 4:00-5:00 PM | 1.0 hr | Team, 5/5 | Online | Worked on Assignment 9 and technical documentation. |
 | Nov 10 | 3:30-4:30 PM | 1.0 hr | Team, 4/5 | In person | Ethics and responsible use considerations. Assignment 11. Hinna absent. |
-| Nov 16 | 4:00-6:00 PM | 2.0 hrs | Team, 5/5 | Online | Developed the filming plan and presentation script. Assignment 12 and fall advisor judging rubric. |
-| Nov 17 | 3:30-5:00 PM | 1.5 hrs | Team, 5/5 | In person | Filmed the final video. Hinna's backend design draft was returned with advisor review comments. Assignment 13. |
+| Nov 16 | 4:00-6:00 PM | 2.0 hrs | Team, 5/5 | Online | Hinna presented Backend Design document and received feedback from advisors. Developed the filming plan and presentation script. Assignment 12 and fall advisor judging rubric. |
+| Nov 17 | 3:30-5:00 PM | 1.5 hrs | Team, 5/5 | In person | Filmed the final video. Assignment 13. |
 
 
 **Institution:** University of Cincinnati
