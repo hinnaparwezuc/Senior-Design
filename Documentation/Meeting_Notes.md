@@ -38,7 +38,7 @@ All dates listed below are in 2026. Attendance counts refer to student team memb
 | Oct 14 | 4:00-5:00 PM | 1.0 hr | Team, 5/5, and advisor | Microsoft Teams | Advisor approval of revised interview questions. Assignments 7 and 8. |
 | Oct 20 | 3:30-6:00 PM | 2.5 hrs | Team, 5/5 | In person | Reviewed student interview results and organized interview recordings in the Teams channel. Assignment 8. |
 | Oct 28 | 4:00-5:00 PM | 1.0 hr | Team, 5/5, and advisors | Online | Reviewed the project task list, milestones, timeline, and effort matrix. Assignment 8. |
-| Oct 30 | 4:00-5:00 PM | 1.0 hr | Team, 5/5 | Online | Worked on Assignment 9 and technical documentation. |
+| Oct 30 | 4:00-5:00 PM | 1.0 hr | Team, 5/5 | Online | Mbathio presented analysis of interview data from the 22 interviews team recorded. Worked on Assignment 9 and technical documentation. |
 | Nov 10 | 3:30-4:30 PM | 1.0 hr | Team, 4/5 | In person | Ethics and responsible use considerations. Assignment 11. Hinna absent. |
 | Nov 16 | 4:00-6:00 PM | 2.0 hrs | Team, 5/5 | Online | Hinna presented Backend Design document and received feedback from advisors. Developed the filming plan and presentation script. Assignment 12 and fall advisor judging rubric. |
 | Nov 17 | 3:30-5:00 PM | 1.5 hrs | Team, 5/5 | In person | Filmed the final video. Assignment 13. |
