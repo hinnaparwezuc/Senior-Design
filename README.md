@@ -1,7 +1,8 @@
 
 # ReFrame — CEAS Co-op Reflection System
 
-**University of Cincinnati | CS 5001 | Fall 2026**
+**University of Cincinnati | College of Engineering and Applied Science**  
+**CS 5001 — Senior Design | Fall 2026**
 
 ## Table of Contents
 
@@ -16,22 +17,237 @@
 9. [Budget](#9-budget)
 10. [Appendix](#10-appendix)
 
+---
+
 ## 1. Team Names and Project Abstract
+
+### Team Members
+
+- Hinna Parwez
+- Aradana Nair
+- Maria Malik
+- Priyanshi Kulshreshtha
+- Mbathio Lo
+
+### Faculty Advisors
+
+- Dr. David Reeping
+- Dr. Cedrick Kwuimy
+
+### Project Abstract
+
+ReFrame is a web application designed to enhance experiential learning through structured co-op reflections. The system supports rotation-specific reflection prompts, student submissions, and authorized advisor reviews to improve professional development while prioritizing accessibility, security, and student privacy.
+
+---
 
 ## 2. Project Description
 
+ReFrame is being developed to support the University of Cincinnati College of Engineering and Applied Science (CEAS) co-op reflection process.
+
+The proposed system allows students to document accomplishments, challenges, and professional development goals following their co-op rotations. Assigned advisors can review submitted reflections and summaries to support meaningful advising conversations.
+
+### Project Objectives
+
+- Provide a structured reflection process for students completing co-op rotations.
+- Support rotation-specific reflection prompts.
+- Allow students to review and submit their responses.
+- Enable authorized advisors to access student reflections.
+- Support separate supervisor evaluations as a planned feature.
+- Protect student information through authentication, authorization, and secure data handling.
+- Improve usability and accessibility across supported browsers and devices.
+
+### Supporting Documentation
+
+- [Project Description](Project-Description.md)
+- [Project Constraints](Project-Constraints.md)
+
+---
+
 ## 3. User Stories and Design Diagrams
+
+### User Stories
+
+The user stories document stakeholder needs, expected system interactions, and functional expectations for ReFrame.
+
+- [User Stories](User_Stories.md)
+
+### Design Diagrams
+
+The following diagrams document the system architecture and detailed component designs.
+
+| Diagram | Document |
+|---|---|
+| D0 - High-Level Design | [View D0 Diagram](Design_Diagrams/D0_High_Level_Design.pdf) |
+| D1 - Detailed Design | [View D1 Diagram](Design_Diagrams/D1_Detailed_Design.pdf) |
+| D2 - Detailed Design | [View D2 Diagram](Design_Diagrams/D2_Detailed_Design.pdf) |
+
+### System Components
+
+| Component ID | Component | Purpose |
+|---|---|---|
+| C1 | Web Front End | Provides user interfaces for students, advisors, and supervisors. |
+| C2 | Access Control Service | Manages authorization and controlled access to student records. |
+| C3 | Reflection Service | Validates and processes student reflection submissions. |
+| C4 | Prompt Configuration Store | Maintains rotation-specific reflection prompts. |
+| C5 | Summary Generator | Generates extractive summaries of student reflections. |
+| C6 | Supervisor Evaluation Service | Supports supervisor evaluation submission and management. |
+| C7 | Reflection Database | Stores reflection records and related information. |
+
+The system is designed to integrate with university sign-in and student-record services, subject to technical and institutional approval.
+
+### Design Conventions
+
+<!-- To be completed -->
+
+### Requirements and Technical Documentation
+
+| Document | Description |
+|---|---|
+| [Requirements Document](Requirements_Document.md) | Functional and non-functional requirements, including requirement IDs. |
+| [Technical Specification](Technical_Specification.md) | System architecture, component interfaces, and technical design decisions. |
+| [Test Plan](Test_Plan.md) | Verification and validation strategy, test cases, acceptance criteria, and testing responsibilities. |
+
+### Verification and Validation
+
+ReFrame uses a planned multi-layer testing approach to verify that the system satisfies documented requirements and addresses stakeholder needs.
+
+| Testing Layer | Focus |
+|---|---|
+| Unit Testing | Individual functions, validation rules, and access decisions. |
+| Integration Testing | Communication between application components and services. |
+| System Testing | Complete student, advisor, and supervisor workflows. |
+| Acceptance Testing | Stakeholder review and usability evaluation. |
+| Non-Functional Testing | Performance, reliability, security, and browser compatibility. |
+
+Security, access control, and data integrity are prioritized because the application handles student educational information.
+
+Test execution and evaluation results will be documented during the implementation phase of CS 5002.
+
+### Requirements Traceability Matrix
+
+<!-- To be completed after reconciling requirements, design elements, and test cases. -->
+
+| Requirement ID | Design Element | Test Case ID |
+|---|---|---|
+
+---
 
 ## 4. Project Tasks and Timeline
 
+The project task list documents development activities, assigned responsibilities, milestones, and the project timeline.
+
+- [Project Tasks and Timeline](Tasklist.md)
+
+---
+
 ## 5. ABET Concerns Essay
+
+<!-- Final ABET Concerns Essay to be added. -->
+
+### Supporting Documentation
+
+- [Ethics Statement](Ethics_Statement.md)
+
+---
 
 ## 6. PPT Slideshow
 
+<!-- Final PowerPoint slideshow to be added. -->
+
+### Supporting Documentation
+
+- [Presentation Run Sheet](Presentation/Run_Sheet.md)
+- [Advisor Feedback](Presentation/Advisor_Feedback.md)
+
+---
+
 ## 7. Self-Assessment Essays
+
+<!-- Individual self-assessment essay links to be added. -->
+
+| Team Member | Self-Assessment Essay |
+|---|---|
+| Hinna Parwez | |
+| Aradana Nair | |
+| Maria Malik | |
+| Priyanshi Kulshreshtha | |
+| Mbathio Lo | |
+
+---
 
 ## 8. Professional Biographies
 
+The following professional biographies document the academic backgrounds, technical experiences, and professional interests of each team member.
+
+- [Hinna Parwez](Professional%20Biography/Hinna%20Parwez.md)
+- [Aradana Nair](Professional%20Biography/Aradana_Nair_Proessional_Bio.md)
+- [Maria Malik](Professional%20Biography/Maria%20Malik.md)
+- [Priyanshi Kulshreshtha](Professional%20Biography/Priyanshi-Biography.md)
+- [Mbathio Lo](Professional%20Biography/Mbathio%27s%20Biography.md)
+
+---
+
 ## 9. Budget
 
+### Project Expenses
+
+<!-- To be completed after confirming project expenses. -->
+
+### Donated Equipment and Resources
+
+<!-- To be completed after confirming donated resources, their value, and their source. -->
+
+---
+
 ## 10. Appendix
+
+### A. References
+
+<!-- Project references to be added. -->
+
+### B. Project Repositories
+
+| Repository | Description |
+|---|---|
+| [Main Repository](./) | Central repository containing project documentation and design materials. |
+| [Frontend Directory](frontend/) | Frontend application development. |
+| [Backend Directory](backend/) | Backend application development. |
+
+<!-- Additional repository links to be added, if applicable. -->
+
+### C. Meeting Notes
+
+<!-- Meeting records to be added. -->
+
+### D. Advisor Feedback
+
+- [Advisor Feedback](Presentation/Advisor_Feedback.md)
+
+### E. Individual Design Notebooks
+
+Each team member maintains an individual design notebook documenting weekly contributions, design decisions, hours worked, and project blockers.
+
+| Team Member | Design Notebook | Total Hours |
+|---|---|---|
+| Hinna Parwez | | |
+| Aradana Nair | | |
+| Maria Malik | | |
+| Priyanshi Kulshreshtha | | |
+| Mbathio Lo | | |
+
+### F. Evidence of Individual Contributions
+
+<!-- Supporting evidence of at least 45 hours of effort per team member to be added. -->
+
+### G. Licensing and Third-Party Notices
+
+- [MIT License](LICENSE.md)
+- [Third-Party Notices](NOTICE.md)
+
+---
+
+**Project:** ReFrame — CEAS Co-op Reflection System
+
+**Institution:** University of Cincinnati
+
+**Course:** Senior Design — CS 5001 / CS 5002
