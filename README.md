@@ -156,10 +156,40 @@ Test execution and evaluation results will be documented during the implementati
 
 ### Requirements Traceability Matrix
 
-<!-- To be completed after reconciling requirements, design elements, and test cases. -->
+The following matrix maps the project requirements to their corresponding design elements and planned test cases. Test execution and final design reconciliation will occur during Senior Design II.
 
 | Requirement ID | Design Element | Test Case ID |
 |---|---|---|
+| REQ-01 | C3/C4 – Rotation-specific prompt configuration (I6) | TC-A9-001 |
+| REQ-02 | C1/C3 – Required-response validation (I3) | TC-A9-002 |
+| REQ-03 | C3/C7 – Reflection submission and duplicate prevention (I9, Algorithm 2) | TC-A9-003 |
+| REQ-04 | C3/E2 – Student-supplied rotation fallback (I7) | TC-A9-004 |
+| REQ-05 | C3/E2 – Enrollment eligibility and data-use acknowledgment (I3, I7) | TC-A9-005 |
+| REQ-06 | C5/C2 – Summary generation and authorized access (I11) | TC-A9-006 |
+| REQ-07 | C6/C7/E2 – Supervisor evaluation and assignment validation (I12, I13) | TC-A9-007 |
+| REQ-08 | C2/C7 – Authorized reflection access (Algorithm 1) | TC-A9-008 |
+| REQ-09 | C2 – Uniform access-denied responses | TC-A9-009 |
+| REQ-10 | C6/C7 – Supervisor isolation and restricted permissions | TC-A9-010 |
+| REQ-11 | C1/C2 – Advisor student roster | TC-A9-011 |
+| REQ-12 | C4/C7 – Prompt version retention (I6) | TC-A9-012 |
+| REQ-13 | Logging glue – Access event logging | TC-A9-013 |
+| REQ-14 | C1 – Browser draft recovery using sessionStorage | TC-A9-014 |
+| NFR-01 | C1–C7/E2 – System performance and response time | TC-A9-015 |
+| NFR-02 | C1 – Browser compatibility | TC-A9-016 |
+| NFR-03 | C7 – Atomic database transactions (Algorithm 2) | TC-A9-017 |
+| NFR-04 | C2/C3/C6 and logging glue – Privacy of reflection content | TC-A9-018 |
+| NFR-05 | C7 and hosting infrastructure – Backup and recovery | TC-A9-019 |
+| NFR-06 | C1 – Student and advisor usability | TC-A9-020 |
+| NFR-07 | E1 and authentication glue – Token and transport security | TC-A9-021 |
+| CON-01 | C3/C5 – Consistent reflection processing | TC-A9-022 |
+| CON-02 | C5 – Exclusion of sentiment-based grading | TC-A9-023 |
+| CON-03 | C1/C3 – Data-use disclosure and acknowledgment | TC-A9-024 |
+| CON-04 | C5 – Human oversight and exclusion of automated scoring | TC-A9-025 |
+| CON-05 | C3/C5 – Writing-style fairness | TC-A9-026 |
+| CON-06 | C2/C7/E1 and logging glue – Student data protection | TC-A9-027 |
+| CON-07 | C2 – Role-based access restrictions (Algorithm 1) | TC-A9-028 |
+| CON-08 | C7 and hosting infrastructure – Approved data storage | TC-A9-029 |
+| CON-09 | C2 – Restrictions on secondary research use | TC-A9-030 |
 
 ---
 
