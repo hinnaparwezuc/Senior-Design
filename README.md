@@ -194,7 +194,7 @@ The project task list documents development activities, assigned responsibilitie
 
 ## 7. Self-Assessment Essays
 
-Submitted via Canvas individually 
+Submitted via Canvas individually under Assignment 14.
 
 ---
 
