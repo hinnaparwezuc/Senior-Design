@@ -307,19 +307,23 @@ the allocated token budget.
 
 ### E. Individual Design Notebooks
 
-Each team member maintains an individual design notebook documenting weekly contributions, design decisions, hours worked, and project blockers.
+Each team member maintains an individual design notebook documenting weekly contributions, design decisions, hours worked, project challenges, and supporting evidence.
 
 | Team Member | Design Notebook | Total Hours |
 |---|---|---|
-| Hinna Parwez | | |
-| Aradana Nair | | |
-| Maria Malik | | |
-| Priyanshi Kulshreshtha | | |
-| Mbathio Lo | | |
+| Hinna Parwez | [Design Notebook](./notebooks/Hinna_Parwez_Individual_Design_Notebook.md) | 59.5 |
+| Aradana Nair | Pending upload | TBD |
+| Maria Malik | [Design Notebook](./notebooks/Maria_Malik_Individual_Design_Notebook.md) | See notebook |
+| Priyanshi Kulshreshtha | [Design Notebook](./notebooks/Priyanshi_IndividualDesignNotebook.docx) | See notebook |
+| Mbathio Lo | Pending upload | TBD |
 
 ### F. Evidence of Individual Contributions
 
-<!-- Supporting evidence of at least 45 hours of effort per team member to be added. -->
+Supporting evidence of individual project contributions is documented within each team member's design notebook. Each notebook includes weekly work completed, design decisions, hours worked, challenges, and relevant supporting evidence.
+
+Each team member is required to document a minimum of 45 hours of project effort during the semester.
+
+All individual design notebooks and associated evidence are available in the [Individual Design Notebooks](./notebooks/) folder.
 
 ### G. Licensing and Third-Party Notices
 
