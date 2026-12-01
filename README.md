@@ -224,11 +224,38 @@ The following professional biographies document the academic backgrounds, techni
 
 No project-related expenses have been incurred to date.
 
-**Total Expenses: $0.00**
+| Resource | Estimated Cost | Status |
+|---|---:|---|
+| Bearcats GPT API | $0.00 anticipated | Faculty configuration pending |
+| AI model usage | $0.00 anticipated | 15 million tokens per week |
+| Hosting and database | TBD | Pending infrastructure decisions |
+
+**Total Expenses to Date: $0.00**
 
 ### Donated Equipment and Resources
 
-No donated equipment or materials have been received.
+No donated physical equipment or materials have been received.
+
+Following the December 1, 2026 meeting with Thomas Scherz,
+Dr. Reeping, and Dr. Kwuimy, the following university-provided
+resources have been identified:
+
+- Access to Bearcats GPT API and supported AI models.
+- Weekly allocation of 15 million tokens.
+- Faculty-managed API project and credentials.
+- AI model and token usage management through UC Digital
+  Technology Solutions (DTS).
+
+These resources reduce anticipated development and operational
+expenses by eliminating the current need for external AI API
+subscriptions.
+
+### Budget Considerations
+
+Direct API expenses are not currently anticipated, pending
+confirmation of applicable costs. Additional expenses may
+arise from hosting, database infrastructure, or usage beyond
+the allocated token budget.
 
 ---
 
