@@ -194,15 +194,7 @@ The project task list documents development activities, assigned responsibilitie
 
 ## 7. Self-Assessment Essays
 
-<!-- Individual self-assessment essay links to be added. -->
-
-| Team Member | Self-Assessment Essay |
-|---|---|
-| Hinna Parwez | |
-| Aradana Nair | |
-| Maria Malik | |
-| Priyanshi Kulshreshtha | |
-| Mbathio Lo | |
+Submitted via Canvas individually 
 
 ---
 
