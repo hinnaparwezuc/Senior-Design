@@ -313,9 +313,9 @@ Each team member maintains an individual design notebook documenting weekly cont
 |---|---|---|
 | Hinna Parwez | [Design Notebook](./notebooks/Hinna_Parwez_Individual_Design_Notebook.md) | 59.5 |
 | Aradana Nair | Pending upload | TBD |
-| Maria Malik | [Design Notebook](./notebooks/Maria_Malik_Individual_Design_Notebook.md) | See notebook |
-| Priyanshi Kulshreshtha | [Design Notebook](./notebooks/Priyanshi_IndividualDesignNotebook.docx) | See notebook |
-| Mbathio Lo | Pending upload | TBD |
+| Maria Malik | [Design Notebook](./notebooks/Maria_Malik_Individual_Design_Notebook.md) | 55.75 |
+| Priyanshi Kulshreshtha | [Design Notebook](./notebooks/Priyanshi_IndividualDesignNotebook.docx) | 58.5 |
+| Mbathio Lo | Pending upload | 52.5 |
 
 ### F. Evidence of Individual Contributions
 
