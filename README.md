@@ -310,12 +310,13 @@ the allocated token budget.
 Each team member maintains an individual design notebook documenting weekly contributions, design decisions, hours worked, project challenges, and supporting evidence.
 
 | Team Member | Design Notebook | Total Hours |
-|---|---|---|
+|---|---|---:|
 | Hinna Parwez | [Design Notebook](./notebooks/Hinna_Parwez_Individual_Design_Notebook.md) | 59.5 |
-| Aradana Nair | Pending upload | TBD |
+| Aradana Nair | [Design Notebook](./notebooks/Aradana_Nair_Indivitual_Design.md) | 55 |
 | Maria Malik | [Design Notebook](./notebooks/Maria_Malik_Individual_Design_Notebook.md) | 55.75 |
-| Priyanshi Kulshreshtha | [Design Notebook](./notebooks/Priyanshi_IndividualDesignNotebook.docx) | 58.5 |
-| Mbathio Lo | [Design Notebook](./notebooks/Mbathio_Lo_Individual_Design_Notebook.md) | 52.5 |
+| Priyanshi Kulshreshtha | [Design Notebook](./notebooks/Priyanshi_IndividualDesignNotebook.md) | 58.5 |
+| Mbathio Lo | [Design Notebook](./notebooks/Mbathio_lo_notebook.md) | 52.5 |
+| **Total Team Hours** | | **281.25** |
 
 ### F. Evidence of Individual Contributions
 
