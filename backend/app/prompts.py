@@ -10,7 +10,7 @@ Two jobs, both of them fixed text that never involves a model:
 
 Wording is provisional. "C4 question wording and coverage criteria" is still an
 open CEAS decision in the approved design. Where a line below came from the
-interviews, the source is named so it is not silently rewritten later.
+interviews, it is marked so it is not silently rewritten later.
 """
 
 from __future__ import annotations
@@ -45,21 +45,21 @@ _OPENING = {
     "challenge": FixedPrompt(
         id="open.challenge.v1",
         area="challenge",
-        # Tahreem Khan: students skip challenges and report only successes.
+        # Interviews: students skip challenges and report only successes.
         text="What was the hardest part of this stretch of the rotation, and how "
         "did you handle it?",
     ),
     "goal": FixedPrompt(
         id="open.goal.v1",
         area="goal",
-        # Netsanet Thompson: keep the menu, add a line that makes a generic goal
-        # specific. Clara Mouchenier: ask why a goal went unmet, not only whether.
+        # Interviews: keep the menu, add a line that makes a generic goal
+        # specific; ask why a goal went unmet, not only whether.
         text="What are you trying to get better at right now? If a goal you set "
         "earlier has changed or gone unmet, say what happened.",
     ),
 }
 
-# Returning to the same employer. Samarth Edlabadkar gave this wording almost
+# Returning to the same employer. One interview gave this wording almost
 # verbatim: what changed between last year and this year, and what did you do
 # differently. Three students asked for a different question set on a return.
 _OPENING_SAME_EMPLOYER = {
