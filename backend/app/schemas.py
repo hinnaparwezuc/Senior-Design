@@ -1,0 +1,59 @@
+"""Request and response shapes for the I2 contract."""
+
+from __future__ import annotations
+
+from datetime import datetime
+
+from pydantic import BaseModel, Field
+
+
+class QuestionOut(BaseModel):
+    area: str
+    text: str
+    turn_number: int
+    is_followup: bool
+
+
+class PriorTurnOut(BaseModel):
+    """A turn the student already answered.
+
+    Shown back to them in-session. Two interviewees said the sharpest flaw in
+    the current Canvas forms is that you cannot see the goal you set while you
+    are evaluating it.
+    """
+
+    turn_number: int
+    area: str
+    question: str
+    answer: str | None
+    skipped: bool
+
+
+class SessionOut(BaseModel):
+    session_id: str
+    placement_id: str
+    status: str
+    notice_acknowledged: bool
+    turns_used: int
+    turn_limit: int
+    history: list[PriorTurnOut]
+    next_question: QuestionOut | None
+    started_at: datetime
+
+
+class TurnIn(BaseModel):
+    answer_text: str | None = Field(default=None, max_length=20_000)
+    skipped: bool = False
+    # The "this does not fit" control. Logged as a count only: no question text
+    # and no answer text travels with it.
+    flagged_not_fitting: bool = False
+
+
+class NoticeAckIn(BaseModel):
+    session_id: str
+
+
+class ReflectionOut(BaseModel):
+    reflection_id: str
+    placement_id: str
+    submitted_at: datetime
