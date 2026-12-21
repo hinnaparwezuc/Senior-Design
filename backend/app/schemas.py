@@ -4,9 +4,11 @@ from __future__ import annotations
 
 from datetime import datetime
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
-
+# BaseModel: Creates structured data objects
+# Field: Adds restrictions and default values
+# model_validator: Validates relationships between fields
 class QuestionOut(BaseModel):
     area: str
     text: str
@@ -48,7 +50,16 @@ class TurnIn(BaseModel):
     # and no answer text travels with it.
     flagged_not_fitting: bool = False
 
-
+    @model_validator(mode="after")
+    def validate_submission(self):
+            has_answer = bool(self.answer_text and self.answer_text.strip())
+            
+            if self.skipped and has_answer:
+                raise ValueError("Cannot answer and skip a question simultaneously.")
+            
+            if not has_answer and not self.skipped and not self.flagged_not_fitting:
+                raise ValueError("Provide an answer, skip, or flag the question.")
+            return self
 class NoticeAckIn(BaseModel):
     session_id: str
 
